@@ -7,6 +7,17 @@ This is a basic Slack Bolt application implemented based on the [official guide]
 - Uses Socket Mode
 - Listens for "hello" messages and responds with a greeting
 
+## Slack App Configuration
+
+To run this app, your Slack App must be configured with the following:
+
+- **Bot Token Scopes**
+  - `chat:write`: Required to send messages.
+- **Event Subscriptions**
+  - `message.channels`: Required to listen for messages in public channels.
+- **App-Level Token Scopes**
+  - `connections:write`: Required to use Socket Mode.
+
 ## Setup
 
 1. Install dependencies:
